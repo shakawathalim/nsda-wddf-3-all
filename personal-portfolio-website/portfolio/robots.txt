@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://www.nafisahmed.example/sitemap.xml
